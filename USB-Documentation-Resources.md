@@ -1,4 +1,3 @@
-# USB Resources
 - [USB Specification](http://sdphca.ucsd.edu/lab_equip_manuals/usb_20.pdf)
   - [Direct usb.org link with full ZIP of info](https://www.usb.org/document-library/usb-20-specification)
   - The spec sheet will have all the info, but will generally be a last resort because of how dense the documentation is
