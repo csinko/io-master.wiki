@@ -1,0 +1,1 @@
+[Nucleo STM32H7](https://www.digikey.com/product-detail/en/stmicroelectronics/NUCLEO-H743ZI2/497-19452-ND/10130892)
