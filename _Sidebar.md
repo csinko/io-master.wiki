@@ -8,6 +8,7 @@
   - [Circuit Protection](https://github.com/csinko/io-master/wiki/Circuit-Protection-Subsystem)
 ---
 #### [Reference Material](https://github.com/csinko/io-master/wiki/Reference-Material)
+  - [Circuit/PCB Design](https://github.com/csinko/io-master/wiki/Circuit-PCB-Design)
   - [Bus Pirate](https://github.com/csinko/io-master/wiki/Bus-Pirate-References)
   - [USB](https://github.com/csinko/io-master/wiki/USB-Documentation-Resources)
   - [Development Board](https://github.com/csinko/io-master/wiki/Development-Board)
