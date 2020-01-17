@@ -1,0 +1,9 @@
+Circuit Design
+- [Using transistors backwards](https://www.reddit.com/r/electronics/comments/7rj8sk/using_transistors_backwards/)
+
+Schematic Layout
+- [Guidelines for Drawing Schematics](https://www.k-state.edu/edl/docs/pubs/technical-resources/Technote8.pdf)
+
+PCB Design
+- [Seven Habits of Successful 2-Layer Board Designers](https://www.signalintegrityjournal.com/blogs/12-fundamentals/post/1207-seven-habits-of-successful-2-layer-board-designers)
+- [PCB Design Guidelines to Minimize RF Transmissions](https://hackaday.com/2017/01/26/pcb-design-guidelines-to-minimize-rf-transmissions/)
