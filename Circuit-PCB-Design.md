@@ -1,5 +1,6 @@
 Circuit Design
 - [Using transistors backwards](https://www.reddit.com/r/electronics/comments/7rj8sk/using_transistors_backwards/)
+- [Design And Application Guide For High Speed MOSFET Gate Drive Circuits](http://www.radio-sensors.se/download/gate-driver2.pdf)
 
 Schematic Layout
 - [Guidelines for Drawing Schematics](https://www.k-state.edu/edl/docs/pubs/technical-resources/Technote8.pdf)
