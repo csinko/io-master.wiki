@@ -11,8 +11,8 @@ MCU Power and Interface Subsystem
 
 Pin connections on STM32H7:
 
-SWDIO/TMS -> PA13
-SWDCLK/TCK -> PA14
-NC/TDI -> PA15
-SWO/TDO -> PB3
+SWDIO/TMS -> PA13  
+SWDCLK/TCK -> PA14  
+NC/TDI -> PA15  
+SWO/TDO -> PB3  
 nRESET -> PB4
