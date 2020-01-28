@@ -1,3 +1,3 @@
-[Nucleo STM32H7](https://www.digikey.com/product-detail/en/stmicroelectronics/NUCLEO-H743ZI2/497-19452-ND/10130892)
-[STM32H743 Datasheet](https://www.st.com/resource/en/datasheet/stm32h743vi.pdf)
+[Nucleo STM32H7](https://www.digikey.com/product-detail/en/stmicroelectronics/NUCLEO-H743ZI2/497-19452-ND/10130892)  
+[STM32H743 Datasheet](https://www.st.com/resource/en/datasheet/stm32h743vi.pdf)  
 [STM32H743 Reference Manual](https://www.st.com/content/ccc/resource/technical/document/reference_manual/group0/c9/a3/76/fa/55/46/45/fa/DM00314099/files/DM00314099.pdf/jcr:content/translations/en.DM00314099.pdf)
