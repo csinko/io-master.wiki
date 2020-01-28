@@ -1,6 +1,7 @@
 Style
 - Wires come straight out of symbol pins, do not connect directly to symbol pins
 - Use labels instead of long wires
+- Depopulated parts should have an additional attribute ("Depop": "DO NOT POP") visible on the schematic
 
 Readability
 - All connectors have description and pinout labeled
