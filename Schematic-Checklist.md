@@ -1,4 +1,4 @@
-Schematic Style
+Style
 - Wires come straight out of symbol pins, do not connect directly to symbol pins
 - Use labels instead of long wires
 
