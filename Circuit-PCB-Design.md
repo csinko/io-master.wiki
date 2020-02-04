@@ -11,3 +11,4 @@ PCB Design
 - [Seven Habits of Successful 2-Layer Board Designers](https://www.signalintegrityjournal.com/blogs/12-fundamentals/post/1207-seven-habits-of-successful-2-layer-board-designers)
 - [PCB Design Guidelines to Minimize RF Transmissions](https://hackaday.com/2017/01/26/pcb-design-guidelines-to-minimize-rf-transmissions/)
 - [Cortex-M Debug Connectors](http://infocenter.arm.com/help/topic/com.arm.doc.faqs/attached/13634/cortex_debug_connectors.pdf)
+- [EMC Tips](http://www.hottconsultants.com/tips.html)
